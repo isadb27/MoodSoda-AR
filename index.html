@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>MOOD SODA AR</title>
+
+  <!-- model viewer -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+  <style>
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#ff4fd8,#6a5cff);
+      font-family: Arial, Helvetica, sans-serif;
+      text-align:center;
+      color:white;
+    }
+
+    h1{
+      margin-top:20px;
+      letter-spacing:2px;
+    }
+
+    p{
+      opacity:0.8;
+    }
+
+    model-viewer{
+      width:100%;
+      height:75vh;
+    }
+
+    footer{
+      margin-bottom:20px;
+      opacity:0.7;
+      font-size:14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>MOOD SODA</h1>
+  <p>Rotate the can and place it in your space with AR</p>
+
+  <model-viewer
+      src="Parcial 2 baking.glb"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      auto-rotate
+      camera-controls
+      shadow-intensity="1"
+      exposure="1"
+      environment-image="neutral"
+      alt="Mood Soda 3D Model">
+  </model-viewer>
+
+  <footer>
+    Open this page on your phone and tap the AR button ✨
+  </footer>
+
+</body>
+</html>
